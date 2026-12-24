@@ -1,8 +1,8 @@
 # Sling Surf — Privacy Policy
 
-_Last updated: [DATE]_
+_Last updated: 24.12.2026
 
-Sling Surf ("the game") is made by [DEVELOPER NAME]. This policy explains what data the game handles.
+Sling Surf ("the game") is made by Anes Hasicic. This policy explains what data the game handles.
 
 ## What the game stores on your device
 Your progress (best scores, missions, stars, unlocked items, settings and whether you bought "Remove Ads")
@@ -34,4 +34,4 @@ The game is not directed at children under 13, and we don't knowingly collect pe
 If this policy changes, the new version will be posted at this address with a new date.
 
 ## Contact
-[YOUR CONTACT EMAIL]
+me@anes.io
