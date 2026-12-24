@@ -1,7 +1,7 @@
 # Sling Surf — Support
 
 Thanks for playing Sling Surf! If something isn't working, the answers below cover the most common
-questions. Still stuck? Write to **[YOUR CONTACT EMAIL]** and we'll get back to you, usually within a
+questions. Still stuck? Write to **me@anes.io** and we'll get back to you, usually within a
 few days.
 
 When you write, please include your device model, iOS version, the game version (App Store page or
@@ -74,7 +74,7 @@ Open **Settings › Privacy Choices** in the game.
 
 **What data does the game collect?**
 Your progress is stored only on your device. Ads are provided by Google AdMob. See our
-[Privacy Policy]([PRIVACY POLICY URL]) for details.
+[Privacy Policy](https://anes.io/slingsurf.github.io/privacy-policy.md) for details.
 
 ---
 
@@ -108,4 +108,4 @@ Delete and reinstall the app. Restore Remove Ads afterwards with Settings › Re
 
 ---
 
-© [YEAR] [DEVELOPER NAME]. Sling Surf is not affiliated with Apple or Google.
+© [2026] [me@anes.io]. Sling Surf is not affiliated with Apple or Google.
